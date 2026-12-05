@@ -1,5 +1,4 @@
-#  Is this really what the LLM's *thinking*?
-## On the reliability of natural language explanations of LLM activations 
+#  How reliable are natural language explanations of LLM activations?
 
 
 ***NOTE: This is a 12-hour research sprint. The results are limited by the data distributions and model families tested.***
