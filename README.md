@@ -1,7 +1,7 @@
 #  How reliable are natural language explanations of LLM activations?
 
 
-***NOTE: This is a research sprint. The results are limited by the data distributions and model families tested.***
+***NOTE: The results are limited by the data distributions and model families tested.***
 
 ## Abstract
 
