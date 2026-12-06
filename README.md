@@ -1,4 +1,4 @@
-#  How reliable are natural language explanations of LLM activations?
+#  [Research Note] Can Reconstruction Scores Distinguish Entailed from Unsupported Claims in Qwen NLAs (7B, 27B)?
 
 
 ***NOTE: The results are limited by the data distributions and model families tested.***
