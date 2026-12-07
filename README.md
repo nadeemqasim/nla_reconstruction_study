@@ -1,7 +1,7 @@
 #  Can Reconstruction Scores Distinguish Entailed from Unsupported Claims in Qwen NLAs (7B, 27B)?
 
 
-***RESEARCH NOTE. The results are limited by the data distributions and model families tested.***
+***RESEARCH NOTE. The results are limited by the data distributions and model families tested. [Blog Post](https://www.lesswrong.com/posts/nmXzfwsEpGtfG4Bw2/deletion-gap-of-reconstruction-in-natural-language).*** 
 
 ## Abstract
 
