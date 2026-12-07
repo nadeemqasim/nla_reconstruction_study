@@ -5,7 +5,7 @@
 
 ## Abstract
 
-We can monitor AI agents on several levels: behavior, reasoning traces, and *internal thoughts*. The third category contains Natural Language AutoEncoders (NLAs). They convert a single activation of a large language model (LLM) into natural language output.
+We can monitor AI agents on several levels: behavior, reasoning traces, and *internal thoughts*. The third category contains Natural Language AutoEncoders [(NLAs)](https://transformer-circuits.pub/2026/nla/) . They convert a single activation of a large language model (LLM) into natural language output.
 
 NLAs are trained unsupervised with an encoder decoder pair. Recent results found worse reconstruction errors on average from deleting true claims (*for a very particular definition of true).
 
